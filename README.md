@@ -68,22 +68,22 @@ The global **Network Performance Monitoring (NPM)** market is valued at approxim
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[ntopng](https://github.com/ntop/ntopng)** [![GitHub stars](https://img.shields.io/github/stars/ntop/ntopng?style=social&color=white)](https://github.com/ntop/ntopng/stargazers)  
+- **[ntopng](https://github.com/ntop/ntopng)** [![GitHub_Stars](https://img.shields.io/github/stars/ntop/ntopng?style=social&color=white)](https://github.com/ntop/ntopng/stargazers)  
   **High-speed web-based traffic analysis and flow collection** (GPLv3, C++/Lua)—provides real-time deep packet inspection (nDPI), NetFlow/sFlow/IPFIX collection, latency/jitter metrics, and host-level traffic visibility. **Best for**: teams needing a mature, feature-rich self-hosted traffic analyzer and flow probe.
 
-- **[blackbox_exporter](https://github.com/prometheus/blackbox_exporter)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/blackbox_exporter?style=social&color=white)](https://github.com/prometheus/blackbox_exporter/stargazers)  
+- **[blackbox_exporter](https://github.com/prometheus/blackbox_exporter)** [![GitHub_Stars](https://img.shields.io/github/stars/prometheus/blackbox_exporter?style=social&color=white)](https://github.com/prometheus/blackbox_exporter/stargazers)  
   **Official Prometheus blackbox prober** (Apache-2.0, Go)—probes endpoints over HTTP, HTTPS, DNS, TCP, ICMP, and gRPC to measure latency, TLS certificate expiry, and availability. **Best for**: Prometheus/Grafana users needing lightweight synthetic endpoint and network probing.
 
-- **[LibreNMS](https://github.com/librenms/librenms)** [![GitHub stars](https://img.shields.io/github/stars/librenms/librenms?style=social&color=white)](https://github.com/librenms/librenms/stargazers)  
+- **[LibreNMS](https://github.com/librenms/librenms)** [![GitHub_Stars](https://img.shields.io/github/stars/librenms/librenms?style=social&color=white)](https://github.com/librenms/librenms/stargazers)  
   **Auto-discovering PHP/MySQL/SNMP network monitoring system** (GPLv3)—supports CDP, FDP, LLDP, OSPF, BGP, SNMP, and ARP discovery with alerting, distributed polling, and billing. **Best for**: organizations wanting a full-featured, open-source SNMP-based network monitoring platform.
 
-- **[Akvorado](https://github.com/akvorado/akvorado)** [![GitHub stars](https://img.shields.io/github/stars/akvorado/akvorado?style=social&color=white)](https://github.com/akvorado/akvorado/stargazers)  
+- **[Akvorado](https://github.com/akvorado/akvorado)** [![GitHub_Stars](https://img.shields.io/github/stars/akvorado/akvorado?style=social&color=white)](https://github.com/akvorado/akvorado/stargazers)  
   **Open-source NetFlow/IPFIX/sFlow collector, enricher, and visualizer** (AGPLv3, developed by Free, a French ISP). **Pipeline**: receives flows from routers → enriches with **SNMP interface names** and **GeoIP (IPinfo databases)** → stores in **ClickHouse** → presents a **Sankey diagram web UI** showing traffic by source ASN, destination ASN, IP version, port, and more. **Deployment**: official Docker Compose quickstart handles ClickHouse, Kafka, and Akvorado service. **Best for**: network engineers wanting self-hosted flow analysis with real-time visualization—accepting ClickHouse operational ownership.
 
-- **[SmokePing](https://github.com/oetiker/SmokePing)** [![GitHub stars](https://img.shields.io/github/stars/oetiker/SmokePing?style=social&color=white)](https://github.com/oetiker/SmokePing/stargazers)  
+- **[SmokePing](https://github.com/oetiker/SmokePing)** [![GitHub_Stars](https://img.shields.io/github/stars/oetiker/SmokePing?style=social&color=white)](https://github.com/oetiker/SmokePing/stargazers)  
   **Classic latency measurement and smoke-graphing tool** (GPLv2, Perl)—measures, stores, and displays latency, latency distribution (jitter), and packet loss across distributed slaves. **Best for**: ISPs and network engineers wanting long-term, high-precision latency and jitter trend graphs.
 
-- **[RouteLens](https://github.com/yuanweize/RouteLens)** [![GitHub stars](https://img.shields.io/github/stars/yuanweize/RouteLens?style=social&color=white)](https://github.com/yuanweize/RouteLens/stargazers)  
+- **[RouteLens](https://github.com/yuanweize/RouteLens)** [![GitHub_Stars](https://img.shields.io/github/stars/yuanweize/RouteLens?style=social&color=white)](https://github.com/yuanweize/RouteLens/stargazers)  
   **Agentless network observability platform** (MIT, v1.4.0, Go)—single binary with **Ping, MTR traceroute, and SSH-based bandwidth testing**. **Features**: JWT authentication, login rate limiting (5/min), input sanitization, **auto GeoIP database download** and hop enrichment, **historical metrics** (time-series charts for latency, packet loss, bandwidth trends). **Best for**: teams wanting agentless path tracing and latency monitoring in a single binary—no agents on targets.
 
 
