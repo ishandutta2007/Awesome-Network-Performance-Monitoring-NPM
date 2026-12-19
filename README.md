@@ -1,4 +1,11 @@
-# Awesome-Network-Performance-Monitoring-NPM
+![Awesome Network Performance Monitoring Banner](assets/banner.svg)
+
+<p align="left">
+  <a href="https://github.com/isaandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🌐 Awesome-Network-Performance-Monitoring-NPM
 
 ## Top Network Performance Monitoring (NPM) Ecosystem
 
@@ -28,95 +35,56 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global **Network Performance Monitoring (NPM)** market is valued at approximately **$3.4 billion to $4.4 billion** (and projected to grow at a **7%–9.2% CAGR** toward $9B–$12B over the next decade as multi-cloud and hybrid architectures expand). The sector is **moderately consolidated at the top**—with incumbents like Cisco, NetScout, and SolarWinds holding significant enterprise share—while remaining **fragmented across the broader mid-market and cloud-native observability space**, where specialized and eBPF/AI-driven platforms compete for modern workloads.
 
-- [Disclaimer](#disclaimer)
+## ☁️ SaaS/Hosted Platforms
 
-
-
-## SaaS/Hosted Platforms
-
-
-
-- **[Kentik](https://www.kentik.com/)**  
-
-  **Network observability platform** with **credit-based synthetic monitoring pricing**—predictable costs, automatic credit calculation per test, and alerts before running out of credits . **AI-driven analysis** and **autonomous test configuration** included without purchasing separate tools . **Best for**: network teams wanting synthetic monitoring with predictable credit-based pricing and AI-assisted test management.
-
-
-
-- **[ThousandEyes (Cisco)](https://www.thousandeyes.com/)**  
-
-  **Synthetic monitoring across Cloud, Enterprise, and Device Agents**—Connected Devices licensing uses a **license plus unit consumption model** . **Device Agent license** covers on-net network-layer tests (Responsiveness/latency under load, Latency/loss/disconnections) for free; **off-net tests** consume units at region-specific fractional rates (US, EU-W, APJC, LATAM, MENA, AUS) . **Unit consumption**: Responsiveness billed per execution; Latency/loss/disconnection, Jitter, and Ping billed **per cycle** (flat monthly rate regardless of test frequency) . **Example**: 100 devices running 12 responsiveness tests/hour for 31 days at 1/100 units per test = **8,928.01 units** . **Best for**: enterprises needing global synthetic monitoring with granular cost control across regions.
-
-
-
-- **[Dynatrace](https://www.dynatrace.com/)**  
-
-  **Network Performance Monitoring** within the **Dynatrace Platform Subscription (DPS)**—one annual commitment at the platform level, drawdown at transparent rate-card pricing . **No overage premiums**—consumption beyond commitment continues on-demand at the same rates . **Pricing examples**: Full-Stack Monitoring at **$0.01 per memory-GiB-hour**; Infrastructure Monitoring at **$0.04 per hour per host**; Kubernetes Platform Monitoring at **$0.002 per hour per pod** . **Best for**: Dynatrace customers wanting NPM integrated with full-stack observability under a single commitment.
+| Product | Focus & Best For | Starting Price | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[ThousandEyes (Cisco)](https://www.thousandeyes.com/)** | Synthetic monitoring across Cloud, Enterprise, and Device Agents; enterprises needing global synthetic monitoring with granular cost control | ~$9.84/unit/year (min 1,500 units) or ~$72/user/year (Endpoint Essentials) | 15-day free trial (no credit card required; pre-provisioned Cloud Agents & SaaS tests) | ~$53B+ annual revenue / ~$200B+ market cap (Cisco parent; acquired ThousandEyes for ~$1B) |
+| **[Datadog NPM](https://www.datadoghq.com/)** | Per-unit NPM integrated with APM, logs, and infrastructure metrics | $6.25/1K tests/mo (Network Path) or $6.25/host/mo (Cloud Network) | Free forever tier up to 5 hosts (1-day metric retention) + 14-day full-platform free trial | ~$4.5B TTM revenue / ~$63B enterprise value |
+| **[Dynatrace](https://www.dynatrace.com/)** | Full-stack observability & NPM under Dynatrace Platform Subscription (DPS) | $0.01/memory-GiB-hour (Full-Stack) or $0.04/host-hour (Infrastructure) | 14-day free trial (full-stack observability & security platform) | ~$2.18B–$2.20B TTM revenue / ~$13B–$14B market cap |
+| **[ManageEngine OpManager](https://www.manageengine.com/network-monitoring/)** | Device-based network monitoring with modular add-ons (NFA, NCM, IPAM) | $95 (Standard Edition, 10 devices) / $145 (Professional, 10 devices) | Free forever Edition up to 3 devices + 30-day full-featured trial (Windows/Linux) | $1B+ annual revenue (Zoho Corp parent, bootstrapped/private) |
+| **[NetScout](https://www.netscout.com/)** | Adaptive Session Intelligence (ASI) packet-level visibility across physical, virtual, and cloud networks | $9,556.99 (vSTREAM virtual appliance, 8 vCPU license) | 30-day vendor-supervised enterprise Proof-of-Concept (POC) trial | ~$850M–$890M annual revenue / ~$2.1B–$2.6B market cap |
+| **[SolarWinds NPM](https://www.solarwinds.com/network-performance-monitor)** | SNMP-based device monitoring with real-time dashboards and auto-updating topology maps | ~$8/node/month (Observability Self-Hosted Essentials); $166.56 SLX 1-yr renewal | 30-day fully functional free trial | ~$700M+ annual revenue / multi-billion-dollar market cap |
+| **[LogicMonitor](https://www.logicmonitor.com/)** | Hybrid observability with Hybrid Unit pricing across on-prem, cloud, and edge | $16/hybrid unit/month (Essentials, max 999 units) | 15-day free trial across tiered plans | ~$556M+ est. ARR / ~$2.4B valuation |
+| **[ExtraHop](https://www.extrahop.com/)** | Network detection and response (NDR) with deep packet inspection and forensics | Custom enterprise quote (by Gbps throughput or device count) | 14-to-30-day Proof-of-Concept (POC) deployment with hardware/virtual sensors | $200M+ ARR / $900M acquisition valuation (2021) |
+| **[Auvik](https://www.auvik.com/)** | Cloud-based per-device network management for MSPs and IT teams | ~$315/month (Core tier: 5 network devices + 5 servers + 100 workstations) | 14-day free trial (full feature access, no credit card; no network data export) | Private (PE-backed by Great Hill Partners & Golub Capital) |
+| **[Kentik](https://www.kentik.com/)** | Credit-based synthetic monitoring and flow analytics with AI-driven analysis | $2,000/month (Kentik Pro, billed annually) | 30-day free trial (includes ~5M synthetic test credits for cloud, device & flow analytics) | ~$25M–$47M est. ARR / ~$350M–$380M pre-acquisition valuation (acquired by Infoblox) |
 
 
 
-- **[Datadog NPM](https://www.datadoghq.com/)**  
+## 🛠️ Open-Source GitHub Projects
 
-  **Network Performance Monitoring** with **per-unit pricing** (annual/monthly/on-demand): **Network Path $6.25–$9 per 1K tests/month**; **Cloud Network Monitoring $6.25–$9 per network host/month**; **Network Device Monitoring $8.75–$12.75 per device/month**; **Wireless Access Point Monitoring $5–$7.20 per device/month**; **NetFlow Monitoring $11.25–$16.25 per infra host/month** . **Best for**: Datadog customers wanting NPM integrated with APM, logs, and infrastructure metrics.
+- **[ntopng](https://github.com/ntop/ntopng)** [![GitHub stars](https://img.shields.io/github/stars/ntop/ntopng?style=social&color=white)](https://github.com/ntop/ntopng/stargazers)  
+  **High-speed web-based traffic analysis and flow collection** (GPLv3, C++/Lua)—provides real-time deep packet inspection (nDPI), NetFlow/sFlow/IPFIX collection, latency/jitter metrics, and host-level traffic visibility. **Best for**: teams needing a mature, feature-rich self-hosted traffic analyzer and flow probe.
 
+- **[blackbox_exporter](https://github.com/prometheus/blackbox_exporter)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/blackbox_exporter?style=social&color=white)](https://github.com/prometheus/blackbox_exporter/stargazers)  
+  **Official Prometheus blackbox prober** (Apache-2.0, Go)—probes endpoints over HTTP, HTTPS, DNS, TCP, ICMP, and gRPC to measure latency, TLS certificate expiry, and availability. **Best for**: Prometheus/Grafana users needing lightweight synthetic endpoint and network probing.
 
+- **[LibreNMS](https://github.com/librenms/librenms)** [![GitHub stars](https://img.shields.io/github/stars/librenms/librenms?style=social&color=white)](https://github.com/librenms/librenms/stargazers)  
+  **Auto-discovering PHP/MySQL/SNMP network monitoring system** (GPLv3)—supports CDP, FDP, LLDP, OSPF, BGP, SNMP, and ARP discovery with alerting, distributed polling, and billing. **Best for**: organizations wanting a full-featured, open-source SNMP-based network monitoring platform.
 
-- **[ExtraHop](https://www.extrahop.com/)**  
+- **[Akvorado](https://github.com/akvorado/akvorado)** [![GitHub stars](https://img.shields.io/github/stars/akvorado/akvorado?style=social&color=white)](https://github.com/akvorado/akvorado/stargazers)  
+  **Open-source NetFlow/IPFIX/sFlow collector, enricher, and visualizer** (AGPLv3, developed by Free, a French ISP). **Pipeline**: receives flows from routers → enriches with **SNMP interface names** and **GeoIP (IPinfo databases)** → stores in **ClickHouse** → presents a **Sankey diagram web UI** showing traffic by source ASN, destination ASN, IP version, port, and more. **Deployment**: official Docker Compose quickstart handles ClickHouse, Kafka, and Akvorado service. **Best for**: network engineers wanting self-hosted flow analysis with real-time visualization—accepting ClickHouse operational ownership.
 
-  **Network detection and response** with **packet-level forensics**—reveals threats and performance issues that flow-based tools miss. **Best for**: security and network teams needing deep packet inspection and forensic analysis.
+- **[SmokePing](https://github.com/oetiker/SmokePing)** [![GitHub stars](https://img.shields.io/github/stars/oetiker/SmokePing?style=social&color=white)](https://github.com/oetiker/SmokePing/stargazers)  
+  **Classic latency measurement and smoke-graphing tool** (GPLv2, Perl)—measures, stores, and displays latency, latency distribution (jitter), and packet loss across distributed slaves. **Best for**: ISPs and network engineers wanting long-term, high-precision latency and jitter trend graphs.
 
-
-
-- **[NetScout](https://www.netscout.com/)**  
-
-  **Adaptive Session Intelligence** instrumentation—**vSTREAM virtual appliance** provides the same visibility in virtualized and cloud infrastructures as physical environments . **vSTREAM license (8 vCPU)**: **$9,556.99** . **Best for**: enterprises needing packet-level visibility across physical, virtual, and cloud networks.
-
-
-
-- **[SolarWinds NPM](https://www.solarwinds.com/network-performance-monitor)**  
-
-  **SNMP-based network monitoring** with real-time views, dashboards, auto-updating topology maps, and automated discovery . **SLX subscription renewal (1 year, unlimited elements)**: **$166.56** . **Best for**: organizations wanting SNMP-based device monitoring with topology mapping.
-
-
-
-- **[Auvik](https://www.auvik.com/)**  
-
-  **Cloud-based network management** with **per-device pricing** across three categories: network devices, infrastructure devices, and edge devices . **Two tiers**: **Basic** and **Core** (adds advanced analytics, troubleshooting tools, extended monitoring) . **Volume discounts** as device counts increase . **Example**: small business Core tier with 5 network devices + 5 servers + 100 workstations = **~$315/month**; mid-size (25 network + 10 servers + 500 workstations) = **~$1,250/month**; multi-site (100 network + 20 infrastructure) = **~$1,950/month** . **Best for**: MSPs and IT teams wanting per-device network monitoring with automatic server/endpoint inclusion.
-
-
-
-- **[LogicMonitor](https://www.logicmonitor.com/)**  
-
-  **Hybrid observability** with **Hybrid Unit pricing**—one unit = one on-prem collector device, one cloud IaaS, seven cloud PaaS, or five wireless access points (Kubernetes counts by pod: seven pods = one unit) . **Packages**: **Essentials $16/hybrid unit** (max 999 units); **Advanced $27/hybrid unit**; **Signature + Edwin AI $53/hybrid unit** . **NetFlow monitoring** included in Hybrid Observability features . **Best for**: organizations wanting flexible hybrid resource units across on-prem, cloud, and edge.
-
-
-
-- **[ManageEngine OpManager](https://www.manageengine.com/network-monitoring/)**  
-
-  **Device-based licensing**—monitor any number of interfaces, disk volumes, and sensors per device . **Standard Edition**: from **$95** (10 devices) to **$4,095** (1,000 devices) . **Professional Edition**: from **$145** (10 devices) to **$5,995** (1,000 devices) . **Add-ons**: NFA (NetFlow Analyzer) from **$198**; NCM (Network Configuration Manager) from **$190**; Firewall add-on from **$495**; IPAM & SPM from **$110** . **Best for**: organizations wanting device-based network monitoring with modular add-ons.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[Akvorado](https://github.com/akvorado/akvorado)**  
-
-  **Open-source NetFlow/IPFIX/sFlow collector, enricher, and visualizer** (AGPLv3, developed by Free, a French ISP) . **Pipeline**: receives flows from routers → enriches with **SNMP interface names** and **GeoIP (IPinfo databases)** → stores in **ClickHouse** → presents a **Sankey diagram web UI** showing traffic by source ASN, destination ASN, IP version, port, and more . **Deployment**: official Docker Compose quickstart handles ClickHouse, Kafka, and Akvorado service; runs on a SOHO-scale NUC (AMD Ryzen 5, 32GB RAM, 1TB SSD) . **Prerequisites**: Docker/Compose, SNMP enabled on router, NetFlow v9/IPFIX export configured . **Grafana plugin** available . **Demo**: demo.akvorado.net with fake data . **Best for**: network engineers wanting self-hosted flow analysis with real-time visualization—accepting ClickHouse operational ownership.
-
-
-
-- **[RouteLens](https://github.com/yuanweize/RouteLens)**  
-
-  **Agentless network observability platform** (MIT, v1.4.0, Go)—single binary with **Ping, MTR traceroute, and SSH-based bandwidth testing** . **Features**: JWT authentication, login rate limiting (5/min), input sanitization, **auto GeoIP database download** and hop enrichment, **historical metrics** (time-series charts for latency, packet loss, bandwidth trends), target control without deletion . **Deployment**: Docker (`--cap-add NET_RAW --cap-add NET_ADMIN`), Docker Compose, or systemd service . **Architecture**: scheduler → MTR prober, ICMP prober, SSH speed test → SQLite . **Best for**: teams wanting agentless path tracing and latency monitoring in a single binary—no agents on targets.
+- **[RouteLens](https://github.com/yuanweize/RouteLens)** [![GitHub stars](https://img.shields.io/github/stars/yuanweize/RouteLens?style=social&color=white)](https://github.com/yuanweize/RouteLens/stargazers)  
+  **Agentless network observability platform** (MIT, v1.4.0, Go)—single binary with **Ping, MTR traceroute, and SSH-based bandwidth testing**. **Features**: JWT authentication, login rate limiting (5/min), input sanitization, **auto GeoIP database download** and hop enrichment, **historical metrics** (time-series charts for latency, packet loss, bandwidth trends). **Best for**: teams wanting agentless path tracing and latency monitoring in a single binary—no agents on targets.
 
 
 
@@ -140,7 +108,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -158,7 +126,22 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Network-Performance-Monitoring-NPM&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Network-Performance-Monitoring-NPM&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Network Performance Monitoring**! 🙏
+
+If you found this list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your network engineering and SRE peers
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+## ⚠️ Disclaimer
 
 
 
